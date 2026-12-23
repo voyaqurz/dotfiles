@@ -15,6 +15,7 @@ source "$ZRCDIR/prompt.zsh"
 source "$ZRCDIR/alias.zsh"
 source "$ZRCDIR/functions.zsh"
 source "$ZRCDIR/keybinds.zsh"
+source "$ZRCDIR/utils.zsh"
 source "$ZRCDIR/plugins.zsh"
 
 # source-safe "$ZHOMEDIR/.zshrc.local"

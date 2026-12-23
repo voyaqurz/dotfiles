@@ -10,6 +10,7 @@ fi
 
 # --- Default Applications ---
 export EDITOR="nvim"
+# export SUDO_EDITOR="nvim"
 export VISUAL="nvim"
 export PAGER="bat --style=plain"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'" # Syntax-highlighted man pages using bat
@@ -23,6 +24,7 @@ path=(
     "$HOME/.local/bin" # User binaries & custom scripts
     "$HOME/.cargo/bin" # Rust binaries (eza, bat, yazi, zoxide, ripgrep)
     "$HOME/.rustowl"
+    "$HOME/.juliaup/bin"
     $path
 )
 export PATH

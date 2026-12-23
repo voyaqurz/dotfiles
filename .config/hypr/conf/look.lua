@@ -15,7 +15,9 @@ function config.setup()
             allow_tearing = false,
             layout = "dwindle",
         },
-
+        ecosystem = {
+            enforce_permissions = true,
+        },
         decoration = {
             rounding = 3,
             rounding_power = 5,

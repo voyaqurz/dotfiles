@@ -50,8 +50,8 @@ setopt auto_param_keys   # Automatically completes bracket correspondence, etc.
 setopt auto_resume       # Resume when executing the same command name as a suspended process
 
 # setopt auto_correct # Spell check when completing
-setopt correct     # Complete misspellings
-setopt correct_all # Spell check all command lines
+# setopt correct     # Complete misspellings
+# setopt correct_all # Spell check all command lines
 
 #setopt auto_cd               # Move by directory only
 setopt no_beep # Don't beep on command input error

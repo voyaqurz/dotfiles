@@ -132,3 +132,4 @@ hl.device({
 require("conf.look").setup()
 require("conf.rules").setup()
 require("conf.keys").setup(programs)
+require("conf.perms").setup()
